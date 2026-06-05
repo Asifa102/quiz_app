@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496429450689",
+    "project_id": "quiz-application-8d7d1",
+    "storage_bucket": "quiz-application-8d7d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496429450689:android:c24467be3a5471ae879b40",
+        "android_client_info": {
+          "package_name": "com.example.quizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh7gehkwdejlS-44rJ_-sC5pH1a_rWosU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
